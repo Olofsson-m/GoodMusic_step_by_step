@@ -1,4 +1,6 @@
 <Solution>
+  <Project Path="Appmvc/Appmvc.csproj" />
+  <Project Path="AppRazor/AppRazor.csproj" />
   <Project Path="Configuration\Configuration.csproj" />
   <Project Path="Encryptions\Encryptions.csproj" />
   <Project Path="Models\Models.csproj" />
